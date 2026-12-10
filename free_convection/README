@@ -1,0 +1,8 @@
+Free convection: a linearly stratified column (N^2 = 1e-5 s-2, 50 m deep, salinity
+constant) cooled at the surface by a constant 100 W/m2 for two days, without wind. The
+surface cooling drives convection that deepens the mixed layer with time; the case has no
+forcing files.
+
+After a time t the mixed layer is about sqrt(2*B*t/N^2) deep, with B the surface
+buoyancy flux: about 29 m after one day and 40 m after two. A case for convection schemes,
+such as mass-flux (EDMF) schemes.
