@@ -1,0 +1,42 @@
+# Free convection: a linearly stratified column (N^2 = 1e-5 s-2, 50 m) cooled at the
+# surface by 100 W/m2 for two days, no wind. Convection deepens the mixed layer: after a
+# time t it is about sqrt(2*B*t/N^2) deep (B the surface buoyancy flux), 29 m after one
+# day and 40 m after two. A case for convection schemes, such as mass-flux (EDMF) schemes.
+version: 7
+title: free convection
+location:
+   name: free convection
+   depth: 50.0
+time:
+   start: 2005-01-01 00:00:00
+   stop: 2005-01-03 00:00:00
+   dt: 60.0
+grid:
+   nlev: 50
+temperature:
+   method: buoyancy
+   constant_value: 20.0
+   type: conservative
+   NN: 1.0e-05
+salinity:
+   method: constant
+   constant_value: 35.0
+   type: absolute
+surface:
+   fluxes:
+      heat:
+         constant_value: -100.0
+   albedo:
+      method: constant
+turbulence:
+   len_scale_method: omega
+equation_of_state:
+   method: linear_custom
+   linear:
+      T0: 10.0
+output:
+   free_convection:
+      time_unit: hour
+      time_step: 6
+      variables:
+      - source: /*
