@@ -9,3 +9,4 @@ skip this folder; tests of GOTM 8 run all setups.
 | Setup | What it shows |
 |---|---|
 | `free_convection` | a stratified column cooled at the surface, without wind; `gotm_massflux.yaml` with the convective mass flux (EDMF) |
+| `nns_annual` | the case `nns_annual` with ERA5 meteorology (NetCDF, cf-input); all other data from `../../nns_annual` through the data folder `$stable` |
