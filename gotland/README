@@ -20,8 +20,8 @@ for the water column, J. Mar. Syst., 61, 180-211, 2006.
 
 Data files:
 
-meteo.dat      meteorological data extracted from the ERA15 reanalysis data set
-precip.dat     precipitation data extracted from the ERA15 reanalysis data set
-sprof_271.dat  deep salinity profiles at station 271
-tprof_271.dat  deep temperature profiles at station 271
+meteo_file.dat   meteorological data extracted from the ERA15 reanalysis data set
+precip_file.dat  precipitation data extracted from the ERA15 reanalysis data set
+s_prof_file.dat  deep salinity profiles at station 271
+t_prof_file.dat  deep temperature profiles at station 271
 

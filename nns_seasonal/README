@@ -10,8 +10,8 @@ from observations during this PROVESS-NNS experiment.
 
 Two different observed dissipation rate data sets are included:
   
-eps_fly.dat: data from a FLY profiler, processed by School
-             of Ocean Sciences, University of Bangor, Wales 
+e_prof_file.dat: data from a FLY profiler, processed by School
+                 of Ocean Sciences, University of Bangor, Wales 
 
 eps_mst.dat: data from an MST profiler, processed by the Joint Research
              Centre, Ispra, Italy.
