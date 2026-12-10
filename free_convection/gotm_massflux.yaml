@@ -1,0 +1,43 @@
+# free_convection with the convective mass flux (EDMF) switched on: GOTM 8 built with
+# GOTM_USE_MASSFLUX (gotm gotm_massflux.yaml). energy: true needs a first-order turbulence
+# model with a dynamic k-equation (turbulence: turb_method: first_order).
+version: 7
+title: free convection with the convective mass flux
+location:
+   name: free convection
+   depth: 50.0
+time:
+   start: 2005-01-01 00:00:00
+   stop: 2005-01-03 00:00:00
+   dt: 60.0
+grid:
+   nlev: 50
+temperature:
+   method: buoyancy
+   constant_value: 20.0
+   type: conservative
+   NN: 1.0e-05
+salinity:
+   method: constant
+   constant_value: 35.0
+   type: absolute
+surface:
+   fluxes:
+      heat:
+         constant_value: -100.0
+   albedo:
+      method: constant
+turbulence:
+   len_scale_method: omega
+equation_of_state:
+   method: linear_custom
+   linear:
+      T0: 10.0
+output:
+   free_convection_massflux:
+      time_unit: hour
+      time_step: 6
+      variables:
+      - source: /*
+massflux:
+   use: true
