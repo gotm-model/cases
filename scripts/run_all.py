@@ -19,7 +19,7 @@ script_root = os.path.abspath(os.path.dirname(__file__))
 cases_dir = os.path.join(script_root, '..')
 
 skipdirs = ['.git', '.github', 'extern', 'scripts', 'build']
-default_gotm_url = 'https://github.com/gotm-model/code.git'
+default_gotm_url = 'https://github.com/gotm-model/gotm.git'
 
 class TestPhase:
     def __init__(self, path='', depth=0):
